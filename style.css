@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: poppins;
+    background-color: rgb(131, 200, 202);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    height: 100vh;
+}
+
+.calculator{
+    width: 320px ;
+    
+    background-color: rgb(40, 121, 124);
+    border-radius: 20px;
+   
+    display: flex;
+    padding: 20px;
+    flex-direction: column;
+    
+}
+.display{
+    background-color:rgb(211, 250, 252) ;
+    padding: 20px;
+    text-align: right;
+    font-size: 32px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    font-weight: bolder;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(33, 93, 94);
+}
+#operator-sign{
+    font-size: 1.5rem;
+  color: rgb(33, 93, 94);
+
+  
+    
+}
+
+.button{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+}
+.clear{
+    grid-column: span 2;
+    border-radius: 10px;
+    background-color: rgb(33, 93, 94);
+    color: white;
+    
+}
+button{
+    background-color: rgb(211, 247, 248);
+    border: none;
+    color: rgb(33, 93, 94);
+    font-family: 'Courier New', Courier, monospace;
+   font-size: 20px;
+    padding: 20px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+
+
+}
+
+button:hover{
+    background-color: rgb(123, 197, 197);
+    color: white;
+   
+}
+.btn-colored-operator{
+    background-color: rgb(33, 93, 94);
+    color: white;
+}
